@@ -12,6 +12,8 @@ in oncreate add unityActivity = this;
 
 3.Comment out the setContentView line
 
+![](https://github.com/PicoSupport/PicoSupport/blob/master/Assets/01.png)
+
 4.Add the following code on the app-> build.gradle root node, which is the same level as android and dependencies
 
 ```
@@ -45,17 +47,29 @@ gradlew createJarDebug
 
 2.Copy the Jar package to the Assets/Plugins/Android/ directory
 
+![](https://github.com/PicoSupport/PicoSupport/blob/master/Assets/02.png)
+
 3.Copy the picounityactivity.cs file to any directory of the project, such as Assets/
+
+![](https://github.com/PicoSupport/PicoSupport/blob/master/Assets/03.png)
 
 4.Modify the packageName property of the CurrentActivity() method in picounityactive. cs to the packageName of the Jar
 
+![](https://github.com/PicoSupport/PicoSupport/blob/master/Assets/04.png)
+
 5.In the script file, call the Jar package method by passing in the method name through the static method of PicoUnityActivity (see picounityactivity.cs for some overloaded methods).
+
+![](https://github.com/PicoSupport/PicoSupport/blob/master/Assets/05.png)
+
+![](https://github.com/PicoSupport/PicoSupport/blob/master/Assets/06.png)
 
 ## Non-inheriting the MainActivity method
 
 ### Export Jar Package
 
 1.Create a new class and write your own method (here's how to create the file and update the media library)
+
+![](https://github.com/PicoSupport/PicoSupport/blob/master/Assets/07.png)
 
 2.Add the following code on the app-> build.gradle root node, which is the same level as android and dependencies
 
