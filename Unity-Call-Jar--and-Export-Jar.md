@@ -1,5 +1,7 @@
 # Unity Call Jar description
 
+## Compiling Environment:AndroidStudio 3.0 above
+
 ## Inherit the MainActivity method
 
 ### Export Jar Package
